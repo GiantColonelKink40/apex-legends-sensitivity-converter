@@ -1,0 +1,16 @@
+apex-legends
+apex-legends-windows
+apex-legends-offline
+apex-legends-tool
+sensitivity-converter
+aim-settings
+apex-legends-save-editor
+apex-legends-config-editor
+apex-legends-profile-manager
+apex-legends-sensitivity-converter
+apex-legends-cross-game-conversion
+apex-legends-fov-multipliers
+apex-legends-presets
+apex-legends-share-link
+apex-legends-saved-profiles
+apex-legends-quick-restore
